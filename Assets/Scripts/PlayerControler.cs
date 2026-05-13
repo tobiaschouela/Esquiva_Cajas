@@ -2,33 +2,17 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-public class PlayerControler : MonoBehaviour
+public class PlayerControler : MonoBehaviour 
 {
-     
-
-    // Start is called before the first frame update
-    void Start()
-    {
-        
-    }
-
-    // Update is called once per frame
     void Update()
     {
-        if(Input.GetKeyDown(KeyCode.LeftArrow) || Input.GetKeyDown(KeyCode.A))
+        if (Input.GetKeyDown(KeyCode.LeftArrow) || Input.GetKeyDown(KeyCode.A))
         {
-           transform.Translate(-2,0,0);
+            transform.Translate(-2, 0, 0);
         }
-        if(Input.GetKeyDown(KeyCode.RightArrow) || Input.GetKeyDown(KeyCode.D))
+        if (Input.GetKeyDown(KeyCode.RightArrow) || Input.GetKeyDown(KeyCode.D))
         {
-           transform.Translate(2,0,0);
-        }
-    }
-    void OnCollisionEnter (Collision col)
-    {
-        if (col.gameObject.CompareTag("Caja"))
-        {
-            Destroy(gameObject);
+            transform.Translate(2, 0, 0);
         }
     }
 }
